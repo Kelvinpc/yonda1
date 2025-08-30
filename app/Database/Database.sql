@@ -3,11 +3,14 @@ USE recursoshumanos;
 
  CREATE TABLE departamentos(
         iddepartamento              INT AUTO_INCREMENT                      PRIMARY KEY,
-        departemento                VARCHAR(40)                             NOT NULL,
+        departamento                VARCHAR(40)                             NOT NULL,
 
-        CONSTRAINT uk_departamento_depa UNIQUE (departemento)
+        CONSTRAINT uk_departamento_depa UNIQUE (departamento)
 
     )ENGINE = INNODB;
+
+select * from personas;
+
 
 
     CREATE TABLE provincias(
@@ -20,6 +23,63 @@ USE recursoshumanos;
         CONSTRAINT uk_provincia_prov UNIQUE (provincia)
 
     )ENGINE = INNODB;
+
+truncate table provincias;
+truncate table distritos;
+
+select * from provincias;
+    INSERT INTO provincias (idprovincia, provincia, iddepartamento) VALUES
+(1, 'Chachapoyas', 1),
+(2, 'Bagua', 1),
+(3, 'Bongará', 1),
+(4, 'Condorcanqui', 1),
+(5, 'Luya', 1),
+(6, 'Rodríguez de Mendoza', 1),
+(7, 'Utcubamba', 1),
+(8, 'Huaraz', 2),
+(9, 'Aija', 2),
+(10, 'Antonio Raymondi', 2),
+(11, 'Asunción', 2),
+(12, 'Bolognesi', 2),
+(13, 'Carhuaz', 2),
+(14, 'Carlos Fermín Fitzcarrald', 2),
+(15, 'Casma', 2),
+(16, 'Corongo', 2),
+(17, 'Huari', 2),
+(18, 'Huarmey', 2),
+(19, 'Huaylas', 2),
+(20, 'Mariscal Luzuriaga', 2),
+(21, 'Ocros', 2),
+(22, 'Pallasca', 2),
+(23, 'Pomabamba', 2),
+(24, 'Recuay', 2),
+(25, 'Santa', 2),
+(26, 'Sihuas', 2),
+(27, 'Yungay', 2),
+(28, 'Abancay', 3),
+(29, 'Andahuaylas', 3),
+(30, 'Antabamba', 3),
+(31, 'Aymaraes', 3),
+(32, 'Cotabambas', 3),
+(33, 'Chincheros', 3),
+(34, 'Grau', 3),
+(35, 'Arequipa', 4),
+(36, 'Camaná', 4),
+(37, 'Caravelí', 4),
+(38, 'Castilla', 4),
+(39, 'Caylloma', 4),
+(40, 'Condesuyos', 4),
+(41, 'Islay', 4),
+(42, 'La Uniòn', 4),
+(43, 'Huamanga', 5),
+(44, 'Cangallo', 5),
+(45, 'Huanca Sancos', 5),
+(46, 'Huanta', 5),
+(47, 'La Mar', 5),
+(48, 'Lucanas', 5),
+(49, 'Parinacochas', 5),
+(50, 'Pàucar del Sara Sara', 5);
+
 
 
     CREATE TABLE distritos(
@@ -82,6 +142,8 @@ USE recursoshumanos;
         direccion                   VARCHAR(40)                             NOT NULL,
         referencia                  VARCHAR(30)                             NOT NULL,
         estadocivil                 ENUM('Soltero', 'Casado', 'Divorciado', 'Viudo', 'Separado', 'Conviviente')                              NOT NULL,
+        telefono                    CHAR(9)                                 NULL,
+        email                       VARCHAR(200)                            NULL,
         iddistrito                  INT                                     NOT NULL,
 
         CONSTRAINT fk_iddistrito_pers FOREIGN KEY (iddistrito) REFERENCES distritos(iddistrito),
@@ -91,6 +153,7 @@ USE recursoshumanos;
     )ENGINE = INNODB;
 
 
+drop table personas;
 
     CREATE TABLE contratos(
         idcontrato                  INT AUTO_INCREMENT                      PRIMARY KEY,

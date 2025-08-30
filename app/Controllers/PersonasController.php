@@ -21,6 +21,14 @@ public function index(){
     return view("personas/index", $datos);
 }
 
+public function renovacion(){
+    $personas=new Personas();
+    $datos['listarpersonas']=$personas->Vista_Empleados();
+    $datos['header'] = view("Layouts/header");
+    $datos['footer'] = view("Layouts/footer");
+    return view("personas/renovacion", $datos);
+}
+
 public function registrar(){
   $personas=new Personas();
   $data=[

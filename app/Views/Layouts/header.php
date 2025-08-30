@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ES">
 <!-- [Head] start -->
 
 <head>
@@ -72,7 +72,7 @@
           </a>
           <ul class="pc-submenu">
             <li class="pc-item"><a class="pc-link" href="<?=base_url('personas')?>">Personas</a></li>
-            <li class="pc-item"><a class="pc-link" href="#!">Renovacion</a></li>
+            <li class="pc-item"><a class="pc-link" href="<?=base_url('renovacion')?>">Renovacion</a></li>
           </ul>
         </li>
         <li class="pc-item pc-hasmenu">

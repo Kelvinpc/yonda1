@@ -31,4 +31,7 @@ $routes->get('/personas/editar', 'PersonasController::editar/areas');
 $routes->post('/personas/areas', 'PersonasController::areas');
 $routes->post('/personas/cargos', 'PersonasController::cargos');
 
+$routes->get('/renovacion', 'PersonasController::renovacion');
+
+
 

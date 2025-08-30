@@ -233,7 +233,7 @@
         
         if (!iddepartamento){ return }
 
-        const response = await fetch(`http://yonda1.test/personas/provincias`, {
+        const response = await fetch(`http://yonda1.test:8080/personas/provincias`, {
             method: 'POST',
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify({iddepartamento: iddepartamento})
@@ -252,7 +252,7 @@
             const idprovincia=provincias.value;
             if(!idprovincia){return}
 
-            const response=await fetch(`http://yonda1.test/personas/distritos`,{
+            const response=await fetch(`http://yonda1.test:8080/personas/distritos`,{
                 method:'POST',
                 headers:{'Content-Type':'application/json'},
                 body: JSON.stringify({idprovincia})
@@ -271,7 +271,7 @@
 
             if(!idarea){return}
 
-            const response=await fetch(`http://yonda1.test/personas/cargos`,{
+            const response=await fetch(`http://yonda1.test:8080/personas/cargos`,{
                 method:'POST',
                 headers:{'Content-Type':'application/json'},
                 body: JSON.stringify({idarea})

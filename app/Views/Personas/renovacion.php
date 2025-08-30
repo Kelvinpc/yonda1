@@ -1,7 +1,7 @@
 <?= $header ?>
 <div class="pc-container my-2">
   <div class="pc-content">
-    <h4>Trabajadores</h4>
+    <h4>Trabajadores inactivo</h4>
     <a href="<?= base_url('personas/registrar') ?>">Registrar</a>
   
     <hr>
